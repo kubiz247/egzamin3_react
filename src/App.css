@@ -2,6 +2,11 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    background-image: url("https://images.wallpaperscraft.com/image/single/autumn_forest_park_128379_1920x1080.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 1920px
+
 }
 li{
     height: 90px;
@@ -12,6 +17,9 @@ button{
     background-color: white;
     border: none;
     font-weight: bold;
+}
+.ipsum{
+    width: 300px;
 }
 .searching{
     width: 300px;
